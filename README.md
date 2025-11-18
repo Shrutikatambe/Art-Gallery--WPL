@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+
 
 ## Project info
 
@@ -8,7 +8,6 @@
 
 There are several ways of editing your application.
 
-**Use Lovable**
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/061772ed-0c20-4060-85fd-a4155aa498fd) and start prompting.
 
@@ -64,7 +63,6 @@ This project is built with:
 
 Simply open [Lovable](https://lovable.dev/projects/061772ed-0c20-4060-85fd-a4155aa498fd) and click on Share -> Publish.
 
-## Can I connect a custom domain to my Lovable project?
 
 Yes, you can!
 
